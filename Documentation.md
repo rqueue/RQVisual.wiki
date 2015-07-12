@@ -28,7 +28,7 @@ Fixed width of 40. Note: Multiple width constrains and inequalities are not supp
 Constrain views to have equal widths. The scope of the `==` constraint is within the same row only. That is, views within separate rows cannot be constrained to have the same width.
 
 **Constraining heights**
-* `[view1][view2]`  
+* `[view1(40)][view2]`  
 Flexible height where `view1` and `view2` are pinned to the views above and below them and resize accordingly.
 
 * `[view1][view2](40)`  
