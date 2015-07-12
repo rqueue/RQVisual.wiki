@@ -32,13 +32,13 @@ Flexible height where `view1` and `view2` are pinned to the views above and belo
 Fixed height of 40 for both `view1` and `view2`. Views within the same row must have the same height constraints.
 
 **Horizontal positioning**
-*`[view(40)<]`  
+* `[view(40)<]`  
 Pins the view to the view on its left.
 
-*`[view(40)>]`  
+* `[view(40)>]`  
 Pins the view to the view on its right.
 
-*`[view(40)<>]`  
+* `[view(40)<>]`  
 Centers the view within its row.
 
 **Special keywords**
